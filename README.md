@@ -2,6 +2,8 @@
 
 A modern, interactive personal portfolio website built with React 19, TypeScript, Vite, and Three.js / React Three Fiber.
 
+🌐 **Live Website**: [https://portfolio-kappa-kohl-38.vercel.app](https://portfolio-kappa-kohl-38.vercel.app)
+
 ## 🛠️ Tech Stack
 - **Framework:** React 19, TypeScript, Vite
 - **Graphics & 3D:** Three.js, React Three Fiber (`@react-three/fiber`)
